@@ -6,11 +6,11 @@
 
 ## JS
 
-[https://github.com/BabyMaybe/CTM-Test/tree/master/text/static/text/js](https://github.com/BabyMaybe/CTM-Test/tree/master/text/static/text/js)
+[https://github.com/BabyMaybe/CTM-Test/blob/master/text/static/text/js/verify.js](https://github.com/BabyMaybe/CTM-Test/blob/master/text/static/text/js/verify.js)
 
 ## CSS
 
-[https://github.com/BabyMaybe/CTM-Test/tree/master/text/static/text/css](https://github.com/BabyMaybe/CTM-Test/tree/master/text/static/text/css)
+[https://github.com/BabyMaybe/CTM-Test/blob/master/text/static/text/css/style.css](https://github.com/BabyMaybe/CTM-Test/blob/master/text/static/text/css/style.css)
 
 # Server Side
 
